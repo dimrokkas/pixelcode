@@ -67,3 +67,35 @@ if (contactForm && successMessage) {
     });
 
 }
+
+const moreAbout = document.querySelector("#moreAbout");
+const readMore = document.querySelector("#readMore");
+let isOpen = false;
+
+if (moreAbout && readMore) {
+
+    readMore.addEventListener("click", function() {
+
+        if (isOpen === false) {
+
+            moreAbout.style.opacity = "1";
+            moreAbout.style.maxHeight = "2000px";
+
+            readMore.textContent = "Διαβάστε λιγότερα";
+
+            isOpen = true;
+
+        } else {
+
+            moreAbout.style.opacity = "0";
+            moreAbout.style.maxHeight = "0";
+
+            readMore.textContent = "Διαβάστε περισσότερα";
+
+            isOpen = false;
+
+        }
+
+    });
+
+}
