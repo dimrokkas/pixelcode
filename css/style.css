@@ -137,6 +137,18 @@ h2 {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+#moreAbout {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 1s ease, max-height 1s ease;
+}
+
+#readMoreBtn {
+    text-align: center;
+    margin-top: 50px;
+}
+
 /* ===== SKILLS PAGE ===== */
 
 .skills-title {
