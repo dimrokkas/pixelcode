@@ -1,3 +1,7 @@
+//------------------------------------------------------------------------
+//Επιλογή μεγένθυσης στοιχείων όταν ο χρήστης κάνει κλικ πάνω στην εικόνα.
+//------------------------------------------------------------------------
+
 const images = document.querySelectorAll(
     ".ptyxio, .toeic, .web-pages, .social-media"
 );
@@ -33,6 +37,9 @@ if (lightbox && lightboxImage) {
     });
 }
 
+//-----------------------------------------------------------------------------
+//Δημιουργία μηνύματος επιβεβαίωσης επιτυχούς αποστολής μηνύματος στην contact.
+//-----------------------------------------------------------------------------
 
 const contactForm = document.getElementById("contact-form");
 const successMessage = document.getElementById("success-message");
@@ -68,6 +75,10 @@ if (contactForm && successMessage) {
 
 }
 
+//---------------------------------------------------------------
+// Δημιουργία επιλογής "Διαβάστε Περισσοτερα" στην καρτέλα About.
+//---------------------------------------------------------------
+
 const moreAbout = document.querySelector("#moreAbout");
 const readMore = document.querySelector("#readMore");
 let isOpen = false;
@@ -96,6 +107,36 @@ if (moreAbout && readMore) {
 
         }
 
+    });
+
+}
+
+//------------------------------------------------------
+// Δημιουργία εναλλαγής γλώσσας σε Ελληνικά και Αγγλικά.
+//------------------------------------------------------
+
+function setLanguage (language) {
+
+    const elements = document.querySelectorAll("[data-i18n]");
+
+    elements.forEach((element) => {
+        const key = element.getAttribute("data-i18n");
+        element.textContent = translations[language][key];
+    });
+
+}
+
+const greekButton = document.querySelector("#lang-el");
+const englishButton = document.querySelector("#lang-en");
+
+if (greekButton && englishButton) {
+
+    greekButton.addEventListener("click", function() {
+        setLanguage("el");
+    });
+
+    englishButton.addEventListener("click", function() {
+        setLanguage("en");
     });
 
 }
