@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects | Δημήτρης Ρόκκας</title>
+    <title data-i18n="projectsPageTitle">Projects | Δημήτρης Ρόκκας</title>
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -12,15 +12,19 @@
 <body>
     <header>
         <div class="header-info">
-            <h1>Δημήτρης Ρόκκας</h1>
-            <p class="tagline">Web Developer | Code Designing</p>
+            <h1 data-i18n="name">Δημήτρης Ρόκκας</h1>
+            <p class="tagline" data-i18n="tagline">Web Developer | Code Designing</p>
         </div>
         <nav class="menu">
-           <a href="index.html">Αρχική</a>
-            <a href="about.html">Σχετικά</a>
-            <a href="skills.html">Δεξιότητες</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Επικοινωνία</a>
+            <a href="index.html" data-i18n="home">Αρχική</a>
+            <a href="about.html" data-i18n="about">Σχετικά</a>
+            <a href="skills.html" data-i18n="skills">Δεξιότητες</a>
+            <a href="projects.html" data-i18n="projects">Projects</a>
+            <a href="contact.html" data-i18n="contact">Επικοινωνία</a>
+            <div class="language-switch">
+                <button id="lang-el" aria-Label="Ελληνικά"> <img src="images/gr-flag.png" alt="Ελληνικά"> </button>
+                <button id="lang-en" aria-Label="English"> <img src="images/gb-flag.png" alt="English"> </button>
+            </div>
         </nav>
         
     </header>
@@ -30,8 +34,8 @@
 
         <article class="my-project">
             <img src="images/my-page.png" alt="Screenshot της προσωπικής μου ιστοσελίδας">
-            <h3>Προσωπικό Portfolio</h3>
-            <p>Προσωπική ιστοσελίδα παρουσίασης και επαγγελματικό portfolio, σχεδιασμένη και κατασκευασμένη από εμένα.</p>
+            <h3 data-i18n="personalPortfolio">Προσωπικό Portfolio</h3>
+            <p><span data-i18n="personalWebsite">Προσωπική ιστοσελίδα παρουσίασης και επαγγελματικό portfolio, σχεδιασμένη και κατασκευασμένη από εμένα.</span></p>
             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
@@ -48,6 +52,9 @@
             <p>© 2026 Dimitris Rokkas. All Rights Reserved.</p>
         </div>
     </footer>
+
+<script src="js/translations.js"></script>
+<script src="js/script.js"></script>
 
 </body>
 

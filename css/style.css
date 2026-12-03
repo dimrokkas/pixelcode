@@ -56,8 +56,15 @@ nav {
 .menu {
     align-self: center;
     display: flex;
-    gap:25px;
+    align-items: center;
+    gap: 25px;
     flex-shrink: 0;
+}
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
 .menu a {
@@ -70,6 +77,22 @@ nav {
 .menu a:hover {
     background-color: #f2f3f5;
     color: #243b5a;
+}
+
+.language-switch button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.language-switch img {
+    width: 25px;
+    height: auto;
+    display: block;
 }
 
 /* ===== MAIN CONTENT AND IMAGES ===== */

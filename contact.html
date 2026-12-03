@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Επικοινωνία | Δημήτρης Ρόκκας</title>
+    <title data-i18n="contactPageTitle">Επικοινωνία | Δημήτρης Ρόκκας</title>
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -12,45 +12,49 @@
 <body>
     <header>
         <div class="header-info">
-            <h1>Δημήτρης Ρόκκας</h1>
-            <p class="tagline">Web Developer | Code Designing</p>
+            <h1 data-i18n="name">Δημήτρης Ρόκκας</h1>
+            <p class="tagline" data-i18n="tagline">Web Developer | Code Designing</p>
         </div>
         <nav class="menu">
-           <a href="index.html">Αρχική</a>
-            <a href="about.html">Σχετικά</a>
-            <a href="skills.html">Δεξιότητες</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Επικοινωνία</a>
+            <a href="index.html" data-i18n="home">Αρχική</a>
+            <a href="about.html" data-i18n="about">Σχετικά</a>
+            <a href="skills.html" data-i18n="skills">Δεξιότητες</a>
+            <a href="projects.html" data-i18n="projects">Projects</a>
+            <a href="contact.html" data-i18n="contact">Επικοινωνία</a>
+            <div class="language-switch">
+                <button id="lang-el" aria-Label="Ελληνικά"> <img src="images/gr-flag.png" alt="Ελληνικά"> </button>
+                <button id="lang-en" aria-Label="English"> <img src="images/gb-flag.png" alt="English"> </button>
+            </div>
         </nav>
         
     </header>
 
     <main>
-        <h2>Επικοινωνία</h2>
-        <form id="contact-form" action="https://formspree.io/f/xkjrgzjw" method="POST">
+        <h2 data-i18n="contactTitle">Επικοινωνία</h2>
+        <form id="contact-form" action="https://formspree.io/f/xkjrgzjw" method="POST" novalidate>
             <div class="form-group">
-                <label for="onoma">Ονοματεπώνυμο:</label>
-                <input type="text" id="onoma" name="onoma" placeholder="Συμπληρώστε το όνοματεπώνυμό σας" minlength="3" maxlength="40" required>
+                <label for="onoma" data-i18n="nameSurname">Ονοματεπώνυμο:</label>
+                <input type="text" id="onoma" name="onoma" data-i18n-placeholder="namePlaceholder" placeholder="Συμπληρώστε το ονοματεπώνυμό σας" minlength="3" maxlength="40" required>
             </div>
 
             <div class="form-group">
                 <label for="email">Email:</label>
-                <input type="email" id="email" name="email" placeholder="Συμπληρώστε το email σας" required>
+                <input type="email" id="email" name="email" data-i18n-placeholder="emailPlaceholder" placeholder="Συμπληρώστε το email σας" required>
             </div>
 
             <div class="form-group">
-                <label for="thema">Θέμα:</label>
-                <input type="text" id="thema" name="thema" placeholder="Θέμα Μηνύματος" required>
+                <label for="thema" data-i18n="subject">Θέμα:</label>
+                <input type="text" id="thema" name="thema" data-i18n-placeholder="subjectPlaceholder" placeholder="Θέμα Μηνύματος" required>
             </div>
 
             <div class="form-group">
-                <label for="message">Μήνυμα:</label>
-                <textarea id="message" name="message" placeholder="Γράψτε το μήνυμά σας" maxlength="150" required></textarea>
+                <label for="message" data-i18n="message">Μήνυμα:</label>
+                <textarea id="message" name="message" data-i18n-placeholder="messagePlaceholder" placeholder="Γράψτε το μήνυμά σας" maxlength="150" required></textarea>
             </div>
-            <button type="submit">Αποστολή</button>
+            <button type="submit" data-i18n="submitBtn">Αποστολή</button>
         </form>
         <p id="success-message" hidden>
-            <span>✓</span> Το μήνυμά σας απεστάλη επιτυχώς!
+            <span>✓</span> <span data-i18n="successMsg">Το μήνυμά σας απεστάλη επιτυχώς!</span>
         </p>
     </main>
 
@@ -62,7 +66,10 @@
             <p>© 2026 Dimitris Rokkas. All Rights Reserved.</p>
         </div>
     </footer>
-    <script src="js/script.js"></script>
+
+<script src="js/translations.js"></script>
+<script src="js/script.js"></script>
+
 </body>
 
 </html>

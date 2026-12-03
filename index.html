@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Αρχική | Δημήτρης Ρόκκας</title>
+    <title data-i18n="indexPageTitle">Αρχική | Δημήτρης Ρόκκας</title>
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -21,8 +21,10 @@
             <a href="skills.html" data-i18n="skills">Δεξιότητες</a>
             <a href="projects.html" data-i18n="projects">Projects</a>
             <a href="contact.html" data-i18n="contact">Επικοινωνία</a>
-            <button id="lang-el">GR</button>
-            <button id="lang-en">EN</button>
+            <div class="language-switch">
+                <button id="lang-el" aria-Label="Ελληνικά"> <img src="images/gr-flag.png" alt="Ελληνικά"> </button>
+                <button id="lang-en" aria-Label="English"> <img src="images/gb-flag.png" alt="English"> </button>
+            </div>
         </nav>
         
     </header>

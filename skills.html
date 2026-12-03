@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Δεξιότητες | Δημήτρης Ρόκκας</title>
+    <title data-i18n="skillsPageTitle">Δεξιότητες | Δημήτρης Ρόκκας</title>
 
     <link rel="stylesheet" href="css/style.css">
 
@@ -12,36 +12,40 @@
 <body>
     <header>
         <div class="header-info">
-            <h1>Δημήτρης Ρόκκας</h1>
-            <p class="tagline">Web Developer | Code Designing</p>
+            <h1 data-i18n="name">Δημήτρης Ρόκκας</h1>
+            <p class="tagline" data-i18n="tagline">Web Developer | Code Designing</p>
         </div>
         <nav class="menu">
-           <a href="index.html">Αρχική</a>
-            <a href="about.html">Σχετικά</a>
-            <a href="skills.html">Δεξιότητες</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Επικοινωνία</a>
+            <a href="index.html" data-i18n="home">Αρχική</a>
+            <a href="about.html" data-i18n="about">Σχετικά</a>
+            <a href="skills.html" data-i18n="skills">Δεξιότητες</a>
+            <a href="projects.html" data-i18n="projects">Projects</a>
+            <a href="contact.html" data-i18n="contact">Επικοινωνία</a>
+            <div class="language-switch">
+                <button id="lang-el" aria-Label="Ελληνικά"> <img src="images/gr-flag.png" alt="Ελληνικά"> </button>
+                <button id="lang-en" aria-Label="English"> <img src="images/gb-flag.png" alt="English"> </button>
+            </div>
         </nav>
         
     </header>
 
     <main>
-        <h2 class="skills-title">Πιστοποιητικά - Δεξιότητες</h2>
+        <h2 class="skills-title" data-i18n="skillsTitle">Πιστοποιητικά - Δεξιότητες</h2>
         <ol class="skills">
-            <li><strong>Εκπαίδευση</strong>
+            <li><strong data-i18n="education">Εκπαίδευση</strong>
                 <ul class="education">
                     <li>
-                        <img class="ptyxio" src="images/prox-ptyxio.png" alt="Το πτυχίο μου" width="200" height="200">
+                        <img class="ptyxio" src="images/ptyxio.png" alt="Το πτυχίο μου" width="200" height="200">
                         <div class="education-info">
-                        <p><strong>ΤΕΧΝΟΛΟΓΙΚΟ ΕΚΠΑΙΔΕΥΤΙΚΟ ΙΔΡΥΜΑ ΛΑΜΙΑΣ</strong></p>
-                        <p>Σχολή Τεχνολογικών Εφαρμογών</p>
-                        <p>Τμήμα: Πληροφορική & Τεχνολογία Υπολογιστών</p>
+                        <p><strong data-i18n="institute">ΤΕΧΝΟΛΟΓΙΚΟ ΕΚΠΑΙΔΕΥΤΙΚΟ ΙΔΡΥΜΑ ΛΑΜΙΑΣ</strong></p>
+                        <p data-i18n="stef">Σχολή Τεχνολογικών Εφαρμογών</p>
+                        <p data-i18n="computerDep">Τμήμα: Πληροφορική & Τεχνολογία Υπολογιστών</p>
                         </div>
                     </li>
                 </ul>
             </li>
             <br>
-            <li><strong>Σεμινάρια/Πιστοποιήσεις</strong>
+            <li><strong data-i18n="seminars">Σεμινάρια/Πιστοποιήσεις</strong>
                 <ul class="certification">
                     <li>
                         <img class="toeic" src="images/toeic.png" alt="TOEIC certificate" width="150" height="200"> 
@@ -53,39 +57,39 @@
                     <li>
                         <img class="web-pages" src="images/istoselides_web.png" alt="seminar of web pages" width="200" height="150">
                         <div class="certification-info">
-                        <p><strong>ΠΑΝΕΠΙΣΤΗΜΙΟ ΠΕΙΡΑΙΩΣ</strong></p>
-                        <p>Σεμινάριο Κατασκευής Ιστοσελίδων</p>
+                        <p><strong data-i18n="papei">ΠΑΝΕΠΙΣΤΗΜΙΟ ΠΕΙΡΑΙΩΣ</strong></p>
+                        <p data-i18n="webPageSeminar">Σεμινάριο Κατασκευής Ιστοσελίδων</p>
                         </div>
                     </li>
                     <li>
                         <img class="social-media" src="images/socialMediaMarketing_web.png" alt="seminar of social media" width="200" height="150">
                         <div class="certification-info">
-                        <p><strong>ΤΕΧΝΟΛΟΓΙΕΣ ΠΛΗΡΟΦΟΡΙΑΣ & ΕΠΙΚΟΙΝΩΝΙΩΝ</strong></p>
-                        <p>Σεμινάριο Χρήσης Τεχνικών & Εργαλείων Social Media Marketing</p>
+                        <p><strong data-i18n="ict">ΤΕΧΝΟΛΟΓΙΕΣ ΠΛΗΡΟΦΟΡΙΑΣ & ΕΠΙΚΟΙΝΩΝΙΩΝ</strong></p>
+                        <p data-i18n="socialMediaSeminar">Σεμινάριο Χρήσης Τεχνικών & Εργαλείων Social Media Marketing</p>
                         </div>
                     </li>
                 </ul>
             </li>
             <br>
-            <li><strong>Τεχνικές Δεξιότητες</strong>
+            <li><strong data-i18n="techSkills">Τεχνικές Δεξιότητες</strong>
                 <ul class="technical-skills">
                     <li>
                         <img class="html" src="images/html5.png" alt="html logo" width="100" height="100">
                         <p><strong>HTML5</strong></p>
-                        <p><strong>Περιγραφή:</strong> Δημιουργία και Δομή Ιστοσελίδων</p>
-                        <p><strong>Επίπεδο:</strong> Βασικές Γνώσεις</p>
+                        <p><strong data-i18n="htmlDescr">Περιγραφή:</strong> <span data-i18n="htmlDescription">Δημιουργία και Δομή Ιστοσελίδων</span></p>
+                        <p><strong data-i18n="htmlLev">Επίπεδο:</strong> <span data-i18n="htmlLevel">Βασικές Γνώσεις</span></p>
                     </li>
                     <li>
                         <img class="css" src="images/css3.png" alt="css logo" width="100" height="100">
                         <p><strong>CSS3</strong></p>
-                        <p><strong>Περιγραφή:</strong> Μορφοποίηση, Σχεδιασμός και Διάταξη Ιστοσελίδων</p>
-                        <p><strong>Επίπεδο:</strong> Βασικές Γνώσεις</p>
+                        <p><strong data-i18n="cssDescr">Περιγραφή:</strong> <span data-i18n="cssDescription">Μορφοποίηση, Σχεδιασμός και Διάταξη Ιστοσελίδων</span></p>
+                        <p><strong data-i18n="cssLev">Επίπεδο:</strong> <span data-i18n="cssLevel">Βασικές Γνώσεις</span></p>
                     </li>
                     <li>
                         <img class="javascript" src="images/javascript.png" alt="javascript logo" width="100" height="100">
                         <p><strong>JavaScript</strong></p>
-                        <p><strong>Περιγραφή:</strong> Προγραμματισμός και Διαδραστικότητα σε Ιστοσελίδες</p>
-                        <p><strong>Επίπεδο:</strong> Σε εξέλιξη</p>
+                        <p><strong data-i18n="jsDescr">Περιγραφή:</strong> <span data-i18n="jsDescription">Προγραμματισμός και Διαδραστικότητα σε Ιστοσελίδες</span></p>
+                        <p><strong data-i18n="jsLev">Επίπεδο:</strong> <span data-i18n="jsLevel">Βασικές Γνώσεις</span></p>
                     </li>
                 </ul>
             </li>
@@ -106,6 +110,7 @@
     <img id="lightbox-image" src="" alt="">
 </div>
 
+<script src="js/translations.js"></script>
 <script src="js/script.js"></script>
 </body>
 
