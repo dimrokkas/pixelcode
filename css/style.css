@@ -34,7 +34,7 @@ header {
     padding: 20px;
     padding-left: 5%;
     padding-right: 5%;
-    
+
     margin: 0 auto;
 }
 
@@ -101,8 +101,8 @@ nav {
     display: block;
     margin: 0 auto;
     width: 75%;
-    height: auto; 
-    margin-top: 30px; 
+    height: auto;
+    margin-top: 30px;
 }
 
 /* ===== SECTIONS ===== */
@@ -134,6 +134,7 @@ h2 {
     color: #243b5a;
     text-decoration: underline;
 }
+
 .about-content {
     background-color: white;
     width: 83%;
@@ -237,7 +238,7 @@ h2 {
     padding: 25px;
     margin-bottom: 30px;
     margin-top: 20px;
-    font-size: 20px; 
+    font-size: 20px;
     flex: 1;
     display: flex;
     flex-direction: column;
@@ -270,13 +271,13 @@ h2 {
     text-align: center;
 }
 
-.ptyxio:hover, 
+.ptyxio:hover,
 .toeic:hover,
 .web-pages:hover,
 .social-media:hover,
 .html:hover,
 .css:hover,
-.javascript:hover  {
+.javascript:hover {
     transform: scale(1.08);
 }
 
@@ -358,7 +359,8 @@ form {
     padding: 24px;
 }
 
-input, textarea {
+input,
+textarea {
     width: 300px;
     padding: 8px;
     margin-top: 4px;
@@ -466,11 +468,11 @@ button:active {
         align-items: center;
     }
 
-        .menu {
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px;
-        }
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -483,7 +485,7 @@ button:active {
     }
 
     form {
-     width: 100%;
+        width: 100%;
     }
 
     input,
@@ -493,7 +495,7 @@ button:active {
     }
 
     h1 {
-    font-size: 28px;
+        font-size: 28px;
     }
 
     .tagline {
@@ -506,12 +508,12 @@ button:active {
 
     header {
         padding: 15px;
-       gap: 15px;
+        gap: 15px;
     }
 
     .profile-image {
         width: 95%;
-       margin-top: 20px;
+        margin-top: 20px;
     }
 
     .about-content {
@@ -522,11 +524,11 @@ button:active {
 
     h2 {
         font-size: 28px;
-       padding: 15px;
+        padding: 15px;
     }
 
     .skills {
-     width: 95%;
+        width: 95%;
         font-size: 24px;
     }
 
