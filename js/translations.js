@@ -1,7 +1,7 @@
 const translations = {
 
     el: {
-        indexPageTitle: "Αρχική | Δημήτρης Ρόκκας",
+        indexPageTitle: "Αρχική | Δημήτρης Ρόκκας | Web Developer",
         name: "Δημήτρης Ρόκκας",
         tagline: "Web Developer | Code Designing",
         home: "Αρχική",
@@ -57,6 +57,14 @@ const translations = {
         jsDescription: "Προγραμματισμός και Διαδραστικότητα σε Ιστοσελίδες",
         jsLev: "Επίπεδο:",
         jsLevel: "Βασικές Γνώσεις",
+        rwdDescr: "Περιγραφή:",
+        rwdDescription: "Σχεδιασμός ιστοσελίδων που προσαρμόζονται άψογα σε κάθε οθόνη",
+        rwdLev: "Επίπεδο:",
+        rwdLevel: "Βασικές Γνώσεις",
+        wordprDescr: "Περιγραφή:",
+        wordprDescription: "Δημιουργία δυναμικών ιστοσελίδων και e-shops σε WordPress & WooCommerce",
+        wordprLev: "Επίπεδο:",
+        wordprLevel: "Βασικές Γνώσεις",
 
         projectsPageTitle: "Projects | Δημήτρης Ρόκκας",
         personalPortfolio: "Προσωπικό Portfolio",
@@ -81,7 +89,7 @@ const translations = {
     },
 
     en: {
-        indexPageTitle: "Home | Dimitris Rokkas",
+        indexPageTitle: "Home | Dimitris Rokkas | Web Developer",
         name: "Dimitris Rokkas",
         tagline: "Web Developer | Code Designing",
         home: "Home",
@@ -137,6 +145,14 @@ const translations = {
         jsDescription: "Programming and Interactivity in Websites",
         jsLev: "Level:",
         jsLevel: "Basic Knowledge",
+        rwdDescr: "Description:",
+        rwdDescription: "Website design that adapts seamlessly to every screen",
+        rwdLev: "Level:",
+        rwdLevel: "Basic Knowledge",
+        wordprDescr: "Description:",
+        wordprDescription: "Building dynamic websites and online stores.",
+        wordprLev: "Level:",
+        wordprLevel: "Basic Knowledge",
 
         projectsPageTitle: "Projects | Dimitris Rokkas",
         personalPortfolio: "Personal Portfolio",
