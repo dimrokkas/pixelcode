@@ -473,7 +473,12 @@ button:active {
         justify-content: center;
         gap: 10px;
     }
+
+    .technical-skills li {
+        flex: 0 0 calc(50% - 12.5px);
+    }
 }
+
 
 @media (max-width: 600px) {
 
@@ -542,6 +547,14 @@ button:active {
     .technical-skills li {
         padding: 15px;
         font-size: 17px;
+    }
+
+    .technical-skills {
+    justify-content: center;
+    }
+
+    .technical-skills li {
+    flex: 0 0 100%;
     }
 
     .my-project {
